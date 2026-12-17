@@ -1,0 +1,20 @@
+--- run_m
+mac..OK
+DOT check OK
+TRAP after 711091 clock cycles
+ALL TESTS PASSED.
+--- run_f
+mac..OK
+DOT check OK
+TRAP after 687990 clock cycles
+ALL TESTS PASSED.
+
+Configuration                          cycles    instret
+rv32i, software multiply                55115      13642
+ENABLE_MUL, MUL + ADD                    5124        642
+ENABLE_FAST_MUL, MUL + ADD               2948        642
+MAC co-processor                         2761        578
+
+consistency (should match the rows above):
+  soft, fast run: 55115 13642
+  mac,  fast run: 2761 578
